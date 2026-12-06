@@ -1,0 +1,27 @@
+{
+  "slug": "tiktok-shop-margin-churn-analyzer-pro",
+  "name": "TikTok Shop Margin & Churn Analyzer Pro",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Financial Optimization",
+  "pitch_summary": "Maximize profitability by analyzing order margins and predicting churn risk with automated API insights, leading to a potential 20% increase in net revenue.",
+  "price_display": "$149/mo",
+  "actions": [
+    "calculate_order_margin",
+    "predict_churn_risk",
+    "optimize_commission_structure"
+  ],
+  "sample_payload": {
+    "order_id": "123456",
+    "shipping_cost": 5.99,
+    "product_price": 49.99,
+    "creator_commission_rate": 0.15,
+    "customer_lifetime_value": 200,
+    "churn_probability": 0.25
+  },
+  "scopes": [
+    "shop.read",
+    "orders.read",
+    "analytics.read"
+  ],
+  "payment_url": "https://buy.stripe.com/cNi3cx53X9Kid4w8ob9N21v"
+}
